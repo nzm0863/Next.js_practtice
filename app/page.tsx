@@ -19,9 +19,15 @@ export default function Home() {
         >
           increment
         </button>
-          <Link href="/about">
-            Aboutへ
-          </Link>
+        <Link href="/about" className="ml-20 bg-gray-200 p-4 rounded text-black">
+          Aboutへ
+        </Link>
+        <Link href="/card" className="ml-20">
+          Cardへ
+        </Link>
+        <Link href="/dashboard" className="ml-20">
+          Dashboardへ
+        </Link>
       </div>
     </main>
   );
